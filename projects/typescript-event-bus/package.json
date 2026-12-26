@@ -1,1 +1,0 @@
-{"description":"Strongly-typed event bus with async handlers, error isolation, wildcard listeners and a max-listener warning hook. No dependencies.","engines":{"node":">=22.6"},"exports":"./src/event-bus.ts","name":"typescript-event-bus","scripts":{"test":"node --test test/event-bus.test.ts"},"type":"module","version":"1.0.0"}
