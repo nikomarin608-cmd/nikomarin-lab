@@ -20,6 +20,11 @@ A small, curated set of practical projects built while learning toward senior-le
 - **PHP Secure Auth** — hashed sessions, login rate limiting, remember-me rotation with theft detection, CSRF. 20 checks.
 - **Solidity Merkle Airdrop** — bitmap claims, sorted-pair Merkle proofs, deadline sweep, reentrancy guard. 16 checks. Learning project; not audited, not for production funds.
 - **Python Agent Runtime** — tool allowlist and schema validation, approval gate for sensitive tools, step/token budgets, hash-chained trace with safe replay. 24 tests.
+- **Go Consistent Hash Ring** — virtual nodes, minimal key movement on add/remove, distinct replica sets. 7 race-tested cases.
+- **Rust WAL Key-Value Store** — CRC-checked append-only log, torn-tail recovery, atomic compaction. 6 tests, clippy clean.
+- **TypeScript CRDTs** — LWW register and observed-remove set with seeded convergence property tests. 5 tests.
+- **Python Raft Lite** — deterministic leader election and log replication under partitions and crashes. 6 tests.
+- **Python SSRF Guard** — DNS-answer validation, obfuscated-host rejection, IP pinning against rebinding. 6 tests.
 
 ## Principles
 

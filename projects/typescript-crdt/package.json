@@ -1,0 +1,1 @@
+{"description":"Conflict-free replicated data types: LWW register and observed-remove set with convergence property tests. No dependencies.","engines":{"node":">=22.6"},"exports":"./src/crdt.ts","name":"typescript-crdt","scripts":{"test":"node --test test/crdt.test.ts"},"type":"module","version":"1.0.0"}

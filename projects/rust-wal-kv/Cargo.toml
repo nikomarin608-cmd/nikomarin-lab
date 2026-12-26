@@ -1,0 +1,7 @@
+[package]
+name = "rust-wal-kv"
+version = "1.0.0"
+edition = "2021"
+description = "Append-only WAL key-value store with CRC-checked records, torn-tail recovery and compaction. No dependencies."
+
+[dependencies]
