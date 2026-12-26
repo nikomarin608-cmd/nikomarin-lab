@@ -11,6 +11,11 @@ A small, curated set of practical projects built while learning toward senior-le
 - **Web Lab** — responsive RTL page, accessible form, safe DOM rendering, HttpOnly session cookie, CORS allowlist, CSP and security headers. 3 tests.
 - **Solidity Escrow** — minimal escrow contract with a reentrancy guard. Learning project; not audited, not for production funds.
 - **Resilient Webhook Dispatcher** (Go) — HMAC-signed at-least-once delivery, stable idempotency keys, bounded backoff with jitter, `Retry-After`, circuit breaker, context cancellation, and metrics. 9 race-tested cases.
+- **Rust Token Bucket** — thread-safe per-key rate limiter, injectable monotonic clock, bounded key set, drift-free refill math. 18 tests + doctest.
+- **Python Job Queue** — dependency-free asyncio queue: bounded concurrency, priority, timeouts, backoff retry with jitter, dead-letter list, graceful drain. 14 tests.
+- **TypeScript Event Bus** — strongly-typed event map, `once`, wildcard listeners, async error isolation, max-listener hook. 19 tests.
+- **SQL Double-Entry Ledger** — balanced-entry trigger guard, sealed-entry immutability, idempotency keys, trial-balance views. 7 tests.
+- **C++ LRU Cache** — header-only thread-safe LRU with per-entry TTL and injectable clock. 18 checks, ASan/UBSan clean.
 
 ## Principles
 

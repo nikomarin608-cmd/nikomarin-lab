@@ -1,0 +1,12 @@
+[package]
+name = "rust-token-bucket"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Thread-safe token-bucket rate limiter with an injectable monotonic clock, per-key buckets and drift-free integer refill math"
+readme = "README.md"
+keywords = ["rate-limit", "token-bucket", "throttling"]
+categories = ["algorithms", "concurrency"]
+
+# No external dependencies: std only.
+[dependencies]
