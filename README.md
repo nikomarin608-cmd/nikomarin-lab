@@ -16,6 +16,10 @@ A small, curated set of practical projects built while learning toward senior-le
 - **TypeScript Event Bus** — strongly-typed event map, `once`, wildcard listeners, async error isolation, max-listener hook. 19 tests.
 - **SQL Double-Entry Ledger** — balanced-entry trigger guard, sealed-entry immutability, idempotency keys, trial-balance views. 7 tests.
 - **C++ LRU Cache** — header-only thread-safe LRU with per-entry TTL and injectable clock. 18 checks, ASan/UBSan clean.
+- **Java Circuit Breaker** — circuit breaker + bulkhead, injectable clock, bounded half-open probes, virtual-thread concurrency. 48 checks.
+- **PHP Secure Auth** — hashed sessions, login rate limiting, remember-me rotation with theft detection, CSRF. 20 checks.
+- **Solidity Merkle Airdrop** — bitmap claims, sorted-pair Merkle proofs, deadline sweep, reentrancy guard. 16 checks. Learning project; not audited, not for production funds.
+- **Python Agent Runtime** — tool allowlist and schema validation, approval gate for sensitive tools, step/token budgets, hash-chained trace with safe replay. 24 tests.
 
 ## Principles
 
