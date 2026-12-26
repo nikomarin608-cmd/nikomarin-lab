@@ -1,0 +1,52 @@
+
+[alice] /start
+[bot] 👋 Welcome! I watch an RSS feed and prices for you.
+
+🤖 Alert Bot — commands:
+/start — welcome
+/help — this message
+/subscribe — get new RSS items as alerts
+/unsubscribe — stop RSS alerts
+/price SYMBOL above|below PRICE — e.g. /price BTC above 100000
+/myalerts — list your active price alerts
+/cancel ID — cancel a price alert
+/status — bot status
+
+[alice] /subscribe
+[bot] ✅ Subscribed. New feed items will arrive here (no duplicates).
+
+[alice] /price BTC above 100000
+[bot] ✅ Alert #1 set: BTC above 100000. It fires once, then switches off.
+
+[alice] /myalerts
+[bot] 🔔 Your alerts:
+#1 BTC above 100000
+
+[alice] /admin
+[bot] ⛔ Admins only.
+
+[boss] /admin
+[bot] 👑 Admin panel
+users: 2
+subscribers: 1
+active_alerts: 1
+triggered_alerts: 0
+seen_items: 0
+events: 7
+
+[boss] /export events
+[bot] 📄 events.csv
+      📎 events.csv (287 bytes)
+
+--- RSS check #1 (new items) ---
+-> [42]: 📰 Bitcoin breaks resistance
+https://example.com/1
+-> [42]: 📰 New Python release
+https://example.com/2
+--- RSS check #2 (same feed: deduplicated, nothing sent) ---
+(nothing)
+
+--- Price check: BTC = 101500 (alert fires once) ---
+[(42, '🔔 BTC is now 101500 (above 100000)')]
+--- Price check again (already fired: nothing) ---
+(nothing)
