@@ -1,6 +1,6 @@
 # Niko Marin — Small Practical Projects
 
-A small, curated set of ten practical projects built while learning toward senior-level engineering. Each project is tiny, focused, tested, and runnable on its own.
+A small, curated set of ten practical projects built while learning toward senior-level engineering. Each project is tiny, focused, tested, and runnable on its own. Together they cover Python, Go, Rust, TypeScript, SQL, C++, Java, PHP, and Solidity.
 
 ## Projects
 
@@ -14,6 +14,10 @@ A small, curated set of ten practical projects built while learning toward senio
 - **[Java Circuit Breaker](projects/java-circuit-breaker)** — circuit breaker + bulkhead, injectable clock, bounded half-open probes, virtual-thread concurrency. 48 checks.
 - **[PHP Secure Auth](projects/php-secure-auth)** — hashed sessions, login rate limiting, remember-me rotation with theft detection, CSRF. 20 checks.
 - **[Solidity Merkle Airdrop](projects/solidity-merkle-airdrop)** — bitmap claims, sorted-pair Merkle proofs, deadline sweep, reentrancy guard. 16 checks. Learning project; not audited, not for production funds.
+
+## How to run
+
+Open any project folder and follow its README: each one documents its own setup and test command, and needs no shared infrastructure.
 
 ## Principles
 
